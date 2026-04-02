@@ -9,7 +9,7 @@
     <!-- SEO: Meta Description -->
     <meta name="description" content="Visit Adam & Eve Coffee in Rush, Co. Dublin. Enjoy freshly roasted coffee, breakfast, lunch, weekend brunch, pastries, and warm community vibes.">
 
-    <!-- SEO: Keywords (optional but taught in class) -->
+    <!-- SEO: Keywords -->
     <meta name="keywords" content="coffee, café, Rush Dublin, brunch, breakfast, lunch, pastries, Adam & Eve Coffee">
 
     <!-- Responsive -->
@@ -21,8 +21,13 @@
 
 <body>
 
+<!-- Background Café Music -->
+<audio autoplay loop>
+    <source src="audio/cafe.mp3" type="audio/mpeg">
+</audio>
+
 <header>
-    <h1>Adam & Eve Coffee – Rush, Co. Dublin</h1>
+    <h1>Adam & Eve Coffee</h1>
 
     <nav>
         <a href="#about">About</a>
@@ -45,6 +50,7 @@
     <h2>Find Us</h2>
     <div class="map-container">
         <iframe 
+            title="Map showing the location of Adam & Eve Coffee"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2371.985351969449!2d-6.096299323393077!3d53.52231847234084!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x486719264b45724b%3A0x1c9a25dae0b1db19!2sAdam%20%26%20Eve%20Coffee!5e0!3m2!1sen!2sie!4v1774971916207!5m2!1sen!2sie"
             width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
         </iframe>
@@ -81,6 +87,19 @@
     <p><a href="menu.html">View our full menu here</a></p>
 </section>
 
+<!-- VIDEO SECTION -->
+<section id="video">
+    <h2>Explore Rush, Co. Dublin</h2>
+
+    <div class="video-container">
+        <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/cmfbhMa-_7o?si=j2MwQalVbTYmlNsW&amp;start=7" 
+        title="YouTube video player" frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+</section>
+
 <!-- OPENING HOURS SECTION -->
 <section id="hours">
     <h2>Opening Hours</h2>
@@ -105,21 +124,27 @@
     </table>
 </section>
 
+<!-- WEATHER API SECTION -->
+<section id="weather">
+    <h2>Current Weather in Rush</h2>
+    <p id="weatherInfo">Loading weather...</p>
+</section>
+
 <!-- CONTACT SECTION -->
 <section id="contact">
     <h2>Contact Us</h2>
 
     <p>Have a question or want to get in touch? Send us a message below.</p>
 
-    <form>
+    <form action="#">
         <label for="name">Name</label>
-        <input type="text" id="name" name="name" placeholder="Your name...">
+        <input type="text" id="name" name="name" placeholder="Your name..." required>
 
         <label for="email">Email</label>
-        <input type="text" id="email" name="email" placeholder="Your email...">
+        <input type="text" id="email" name="email" placeholder="Your email..." required>
 
         <label for="message">Message</label>
-        <textarea id="message" name="message" placeholder="Write something..." style="height:150px"></textarea>
+        <textarea id="message" name="message" placeholder="Write something..." style="height:150px" required></textarea>
 
         <input type="submit" value="Send Message">
     </form>
@@ -138,7 +163,6 @@
         <div class="answer">Yes — all menu and drinks items are available for takeaway.</div>
     </div>
 
-    <script src="script.js"></script>
 </section>
 
 </main>
@@ -147,5 +171,9 @@
     <p>&copy; 2026 Adam & Eve Coffee – Rush, Co. Dublin</p>
 </footer>
 
+<script src="script.js"></script>
+
 </body>
 </html>
+
+
